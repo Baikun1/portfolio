@@ -782,7 +782,7 @@ document.addEventListener('DOMContentLoaded', function() {
       try {
         // Option 1: Using Formspree (you need to create your own endpoint)
         // Replace 'YOUR_FORMSPREE_ENDPOINT' with your actual Formspree endpoint
-        const response = await fetch('https://formspree.io/f/mjkrlgar', {
+        const response = await fetch('https://formspree.io/f/xrenowkd', {
           method: 'POST',
           headers: {
             'Content-Type': 'application/json',
@@ -810,7 +810,7 @@ Message:
 ${data.message}
         `);
         
-        const mailtoLink = `mailto:abhijeetbhale7@gmail.com?subject=${emailSubject}&body=${emailBody}`;
+        const mailtoLink = `mailto:bbaikuntha87@gmail.com?subject=${emailSubject}&body=${emailBody}`;
         
         showMessage(`Form submission failed. <a href="${mailtoLink}" class="underline">Click here to send email directly</a> or try again later.`, 'error');
       } finally {
@@ -907,7 +907,7 @@ document.addEventListener('DOMContentLoaded', function() {
   
 // GitHub API Integration
 document.addEventListener('DOMContentLoaded', function() {
-  const username = 'abhijeetBhale';
+  const username = 'Baikun1';
   
   // GitHub API endpoints
   const endpoints = {

@@ -958,3 +958,37 @@ html {
     padding: 0.375rem;
   }
 }
+
+    /* Styling for the 3D Interactive Tag Cloud */
+    .tagcloud-wrapper {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: 700;
+        color: #a3e635; /* Tailwind lime-400 */
+        cursor: pointer;
+    }
+    .tagcloud-wrapper span:hover {
+        color: #fff;
+        text-shadow: 0 0 10px #a3e635;
+        transition: color 0.2s ease-in-out;
+    }
+
+      /* Customizing GitHub Calendar for Dark Mode & Theme */
+  .calendar {
+      border: none !important;
+      padding: 0 !important;
+      font-family: inherit;
+      background: transparent !important;
+  }
+  .calendar .contrib-column { display: none; /* Hides extra text at bottom to save space */ }
+  .calendar text.wday, .calendar text.month { font-size: 10px; fill: #6b7280; }
+  
+  /* GitHub's exact green colors for the graph */
+  :root {
+      --color-calendar-graph-day-bg: #1f2937; /* Tailwind gray-800 */
+      --color-calendar-graph-day-L1-bg: #0e4429;
+      --color-calendar-graph-day-L2-bg: #006d32;
+      --color-calendar-graph-day-L3-bg: #26a641;
+      --color-calendar-graph-day-L4-bg: #39d353;
+  }
